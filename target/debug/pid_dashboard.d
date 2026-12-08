@@ -1,0 +1,1 @@
+C:\Users\ADVAN\OneDrive\ -\ Politeknik\ Elektronika\ Negeri\ Surabaya\Documents\KULIAH\SEMESTER\ 5\Prak\ Embed\dashboard\pid_dashboard\target\debug\pid_dashboard.exe: C:\Users\ADVAN\OneDrive\ -\ Politeknik\ Elektronika\ Negeri\ Surabaya\Documents\KULIAH\SEMESTER\ 5\Prak\ Embed\dashboard\pid_dashboard\src\main.rs

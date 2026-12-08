@@ -1,0 +1,10 @@
+C:\Users\ADVAN\OneDrive - Politeknik Elektronika Negeri Surabaya\Documents\KULIAH\SEMESTER 5\Prak Embed\dashboard\pid_dashboard\target\debug\build\idna/4f754628c113f6c8\out\idna-4f754628c113f6c8.d: C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\lib.rs C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\deprecated.rs C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\punycode.rs C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\uts46.rs
+
+C:\Users\ADVAN\OneDrive - Politeknik Elektronika Negeri Surabaya\Documents\KULIAH\SEMESTER 5\Prak Embed\dashboard\pid_dashboard\target\debug\build\idna/4f754628c113f6c8\out\libidna-4f754628c113f6c8.rlib: C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\lib.rs C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\deprecated.rs C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\punycode.rs C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\uts46.rs
+
+C:\Users\ADVAN\OneDrive - Politeknik Elektronika Negeri Surabaya\Documents\KULIAH\SEMESTER 5\Prak Embed\dashboard\pid_dashboard\target\debug\build\idna/4f754628c113f6c8\out\libidna-4f754628c113f6c8.rmeta: C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\lib.rs C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\deprecated.rs C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\punycode.rs C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\uts46.rs
+
+C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\lib.rs:
+C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\deprecated.rs:
+C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\punycode.rs:
+C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\uts46.rs:

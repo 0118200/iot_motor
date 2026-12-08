@@ -1,0 +1,9 @@
+C:\Users\ADVAN\OneDrive - Politeknik Elektronika Negeri Surabaya\Documents\KULIAH\SEMESTER 5\Prak Embed\dashboard\pid_dashboard\target\debug\build\zerofrom/e71f91a390fd5678\out\zerofrom-e71f91a390fd5678.d: C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zerofrom-0.1.8\src\lib.rs C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zerofrom-0.1.8\src\macro_impls.rs C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zerofrom-0.1.8\src\zero_from.rs
+
+C:\Users\ADVAN\OneDrive - Politeknik Elektronika Negeri Surabaya\Documents\KULIAH\SEMESTER 5\Prak Embed\dashboard\pid_dashboard\target\debug\build\zerofrom/e71f91a390fd5678\out\libzerofrom-e71f91a390fd5678.rlib: C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zerofrom-0.1.8\src\lib.rs C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zerofrom-0.1.8\src\macro_impls.rs C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zerofrom-0.1.8\src\zero_from.rs
+
+C:\Users\ADVAN\OneDrive - Politeknik Elektronika Negeri Surabaya\Documents\KULIAH\SEMESTER 5\Prak Embed\dashboard\pid_dashboard\target\debug\build\zerofrom/e71f91a390fd5678\out\libzerofrom-e71f91a390fd5678.rmeta: C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zerofrom-0.1.8\src\lib.rs C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zerofrom-0.1.8\src\macro_impls.rs C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zerofrom-0.1.8\src\zero_from.rs
+
+C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zerofrom-0.1.8\src\lib.rs:
+C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zerofrom-0.1.8\src\macro_impls.rs:
+C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zerofrom-0.1.8\src\zero_from.rs:

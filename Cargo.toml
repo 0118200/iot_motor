@@ -1,0 +1,11 @@
+[package]
+name = "pid_dashboard"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.29"
+egui = "0.29"
+egui_plot = "0.29"
+serialport = "4.5"
+rfd = "0.15"

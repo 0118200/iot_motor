@@ -1,0 +1,9 @@
+C:\Users\ADVAN\OneDrive - Politeknik Elektronika Negeri Surabaya\Documents\KULIAH\SEMESTER 5\Prak Embed\dashboard\pid_dashboard\target\debug\build\egui-winit/1124c23d38552f1a\out\egui_winit-1124c23d38552f1a.d: C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui-winit-0.29.1\src\lib.rs C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui-winit-0.29.1\src\clipboard.rs C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui-winit-0.29.1\src\window_settings.rs
+
+C:\Users\ADVAN\OneDrive - Politeknik Elektronika Negeri Surabaya\Documents\KULIAH\SEMESTER 5\Prak Embed\dashboard\pid_dashboard\target\debug\build\egui-winit/1124c23d38552f1a\out\libegui_winit-1124c23d38552f1a.rlib: C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui-winit-0.29.1\src\lib.rs C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui-winit-0.29.1\src\clipboard.rs C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui-winit-0.29.1\src\window_settings.rs
+
+C:\Users\ADVAN\OneDrive - Politeknik Elektronika Negeri Surabaya\Documents\KULIAH\SEMESTER 5\Prak Embed\dashboard\pid_dashboard\target\debug\build\egui-winit/1124c23d38552f1a\out\libegui_winit-1124c23d38552f1a.rmeta: C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui-winit-0.29.1\src\lib.rs C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui-winit-0.29.1\src\clipboard.rs C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui-winit-0.29.1\src\window_settings.rs
+
+C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui-winit-0.29.1\src\lib.rs:
+C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui-winit-0.29.1\src\clipboard.rs:
+C:\Users\ADVAN\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui-winit-0.29.1\src\window_settings.rs:
