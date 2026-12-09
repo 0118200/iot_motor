@@ -126,6 +126,8 @@ void processSerialCommand(char* cmd) {
     Ki = val;
   } else if (strcmp(key, "KD") == 0) {
     Kd = val;
+  } else if (strcmp(key, "KFF") == 0) {
+    Kff = val;
   } else if (strcmp(key, "SP") == 0) {
     if ((setpointRPM > 0 && val < 0) || (setpointRPM < 0 && val > 0)) {
       integral = 0.0;
@@ -214,7 +216,13 @@ void runAutoTuneStep(unsigned long now) {
     Serial.print(",");
     Serial.print(Ki, 4);
     Serial.print(",");
-    Serial.println(Kd, 4);
+    Serial.print(Kd, 4);
+    Serial.print(",");
+    Serial.print(Kff, 4);
+    Serial.print(",");
+    Serial.print(processGainK, 4);
+    Serial.print(",");
+    Serial.println(deadTimeL, 4);
   }
 }
 
@@ -335,6 +343,8 @@ void loop() {
     Serial.print(now);
     Serial.print(",");
     Serial.print(setpointRPM, 2);
+    Serial.print(",");
+    Serial.print(rampedSetpoint, 2); // <-- Tambahan: kurva ramp aktual
     Serial.print(",");
     Serial.print(filteredRPM, 2);
     Serial.print(",");
